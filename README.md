@@ -1,4 +1,5 @@
 ## 千问 QWEN-MT 翻译模型插件 version1.0
+本项目是多功能软件pot-app的非官方翻译插件，源项目地址：[pot-app---github](https://github.com/pot-app/pot-desktop)
 ### 主要功能
 
 - 支持QWEN专用的翻译模型`QWEN-MT-PLUS`/`QWEN-MT-FLASH`/`QWEN-MT-TURBO`
@@ -20,4 +21,5 @@
 - mt翻译模型存在以下限制，因此和普通的QWEN模型存在不兼容的问题，使用QWEN-PLUS等模型可能不适配本插件，请自行修改源文件
   - **仅支持单轮翻译**：模型专为翻译任务设计，不支持多轮对话。
   - **不支持设置 System Message**：不支持通过 `system` 角色的消息来设定全局行为。翻译配置通过 `translation_options` 中定义。
+
 
